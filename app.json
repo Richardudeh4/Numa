@@ -4,7 +4,7 @@
     "slug": "numa",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/images/appMockup.png",
+    "icon": "./assets/images/appMockup.png",
     "scheme": "numa",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -43,7 +43,14 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+    [
+      "@config-plugins/react-native-webrtc",
+      {
+        "microphonePermission": "Allow $(PRODUCT_NAME) to access your microphone for AI voice conversation",
+      }
+    ],
+    ["@livekit/react-native-expo-plugin"]
     ],
     "experiments": {
       "typedRoutes": true,
